@@ -1,1 +1,1 @@
-* stuff
+# Binary Hexadecimal, Bit, Nibble, Byte
