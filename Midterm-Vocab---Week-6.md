@@ -28,5 +28,3 @@
 ## MVC
 * stuff
 
-## Code Sequence, Procedures/Functions, Procedural Abstraction
-* stuff
