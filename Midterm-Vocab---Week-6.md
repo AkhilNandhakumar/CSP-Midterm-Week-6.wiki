@@ -18,6 +18,3 @@
 
 ## Library, Dependencies, Import
 * stuff
-
-## Web API, REST, FETCH, Async, Request, Response
-* stuff
