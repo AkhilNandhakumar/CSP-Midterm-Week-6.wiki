@@ -30,6 +30,3 @@
 
 ## Code Sequence, Procedures/Functions, Procedural Abstraction
 * stuff
-
-## OOP, Class, Attribute, Method, Object
-* stuff
