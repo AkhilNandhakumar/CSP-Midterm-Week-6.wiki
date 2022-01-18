@@ -1,1 +1,3 @@
 # Blueprints
+* Blueprint is a way to create a structure/organization of data in your python filoes
+* It ...
