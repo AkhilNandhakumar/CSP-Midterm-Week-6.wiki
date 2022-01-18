@@ -6,7 +6,12 @@
 
 ## Read
 
+[Code](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/crud/app_crud.py#L78-L88)
+
 ## Update
+
+[Code](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/crud/app_crud.py#L91-L101)
 
 ## Delete
 
+[Code](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/crud/app_crud.py#L104-L113)
