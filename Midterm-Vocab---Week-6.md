@@ -15,6 +15,3 @@
 
 ## Protocol, TCP/IP, HTTP, GET, POST
 * stuff
-
-## Library, Dependencies, Import
-* stuff
