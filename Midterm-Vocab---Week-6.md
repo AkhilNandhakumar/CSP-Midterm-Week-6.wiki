@@ -21,6 +21,3 @@
 
 ## Web API, REST, FETCH, Async, Request, Response
 * stuff
-
-## Blueprints
-* stuff
