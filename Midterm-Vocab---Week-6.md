@@ -33,9 +33,3 @@
 
 ## OOP, Class, Attribute, Method, Object
 * stuff
-
-## CRUD
-* stuff
-
-## Sort, Search-Linear/Binary
-* stuff
