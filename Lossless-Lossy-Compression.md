@@ -11,3 +11,5 @@ Lossy Compression
 Example:
 
 * When compressing an image, it can be divided into blocks and the pixels can be averaged out; not every single pixel must be converted.
+
+### COMPLETE
