@@ -14,3 +14,5 @@
 ## Control [(reviews database control code)](https://github.com/YashShah138/Team-MicrosoftTechSupport/blob/main/crud/app_crud.py#L79)
 * The Control is where routes are created to send information between the Model and the View
 * CRUD features and routes are set up as python functions in app_crud.py (control file)
+
+### COMPLETE
