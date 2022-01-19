@@ -7,3 +7,7 @@ Lossless Compression
 
 Lossy Compression
 * Used when smallest data size or shortest transmission time is most important
+
+Example:
+
+* When compressing an image, it can be divided into blocks and the pixels can be averaged out; not every single pixel must be converted.
