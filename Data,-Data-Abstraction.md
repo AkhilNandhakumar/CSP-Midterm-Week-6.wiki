@@ -26,14 +26,14 @@ Example of Metadata:
 
 ## How to find Metadata
 
-1. Have a file
+### 1. Have a file 📁
 
 ![Picture of Viscious Gobblester File](https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Data_DataAbstraction/Metadata1.png)
 
-2. Right-click the file
+### 2. Right-click the file 🖱️
 
 ![Picture of Viscious Gobblester Right-Clicked](https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Data_DataAbstraction/Metadata2.png)
 
-3. Click Properties
+### 3. Click Properties 📚
 
 ![Picture of Viscious Gobblester Properties](https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Data_DataAbstraction/Metadata3.png)
