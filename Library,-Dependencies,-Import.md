@@ -6,9 +6,9 @@
 
 - Libraries used from other places 🏦
 
-## Import
+## Import 💰
 
-- Imports Libraries as dependencies
+- Imports Libraries as dependencies 🚓
 
 ## Example:
 
