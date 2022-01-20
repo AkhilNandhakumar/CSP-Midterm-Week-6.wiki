@@ -13,6 +13,8 @@
 
 ## Bit
 
+* A single binary digit
+
 ## Nibble
 
 ## Byte
