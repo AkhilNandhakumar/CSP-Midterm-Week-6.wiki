@@ -1,5 +1,3 @@
-# Protocol, TCP/IP, HTTP, GET, POST
-
 NOTE: no one remembers what these stand for. just try to get the gist of what they do don't try to force yourself to memorize it all at once
 
 ## Protocol 👮
