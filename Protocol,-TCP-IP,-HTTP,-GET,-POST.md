@@ -6,7 +6,7 @@ NOTE: no one remembers what these stand for. just try to get the gist of what th
 - The laws of the land for the wild west of networks 🤠
 - Makes sure everything goes where it's supposed to in proper condition 👍
 
-Analogy: Street laws 🚦
+### Analogy: Street laws 🚦
 
 - Makes sure everyone gets where they wanna go 🚗
 - Makes sure everyone gets there intact 💀🚗💨
@@ -15,23 +15,26 @@ Analogy: Street laws 🚦
 
 ## TCP/IP
 
-TCP: The Street Laws 🚦 (Transmission Control Protocol)
+### TCP: The Street Laws 🚦 (Transmission Control Protocol)
 
 - Cuts data up into smaller bits and transfers them 🧩
 - Makes sure data gets there safely 🛑
 - Made by the Internet Engineering Task Force (IETF) 🧙
 
-IP: GPS and Addresses 🗺️ (Internet Protocol)
+### IP: GPS and Addresses 🗺️ (Internet Protocol)
 
 - Defines where something goes 🧭
 - Creates an ID that defines where something goes or comes from (IP Address) 🏠
 - Works with the TCP to get data through a network safely 👍 
 
-Analogy:
+### Analogy:
+
 - TCP is the street laws defining the laws data should follow reach its location 📜
 - TCP is the street laws by dividing traffic into smaller pieces 🚶 
 - IP is GPS because it defines the exact route data needs to take to physically through the network 🛣️
 - IP is Addresses because it labels the destination 📍
+
+![gps picture](https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6319/6319479_sd.jpg;maxHeight=640;maxWidth=550)
 
 ## HTTP 🔗 (Hyper Text Transfer Protocol)
 
