@@ -18,3 +18,5 @@
 ## Nibble
 
 ## Byte
+
+* 8 bits
