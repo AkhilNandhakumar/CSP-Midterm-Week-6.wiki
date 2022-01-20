@@ -21,7 +21,7 @@ Execution Time
 
 ![](https://github.com/AkhilNandhakumar/CSP-Midterm-Week-6/blob/main/static/parallel_computing.png)
 
-* In the diagram above, the execution time is the time it takes to complete Tasks C and D on Core 3: 65 ms
+* In the diagram above, the total execution time is the time it takes to complete Tasks C and D on Core 3: 65 ms
 
 ### Distributed Computing
 
