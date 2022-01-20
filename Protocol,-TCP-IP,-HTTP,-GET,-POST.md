@@ -34,7 +34,7 @@ NOTE: no one remembers what these stand for. just try to get the gist of what th
 - IP is GPS because it defines the exact route data needs to take to physically through the network 🛣️
 - IP is Addresses because it labels the destination 📍
 
-![gps picture](https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6319/6319479_sd.jpg;maxHeight=640;maxWidth=550)
+![gps picture](https://pisces.bbystatic.com/image2/BestBuy_US/images/products/6319/6319479_sd.jpg)
 
 ## HTTP 🔗 (Hyper Text Transfer Protocol)
 
