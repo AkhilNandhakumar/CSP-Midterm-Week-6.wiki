@@ -42,7 +42,7 @@ Analogy:
 
 Example:
 
-
+![Link to this website lol](https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Protocol%2C%20TCP%20IP%2C%20HTTP%2C%20GET%2C%20POST/Hyperlink%20example.png)
 
 ## GET
 
@@ -50,8 +50,20 @@ Example:
 
 Example:
 
+![Python for greet](https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Protocol%2C%20TCP%20IP%2C%20HTTP%2C%20GET%2C%20POST/GETPOST1.png)
 
+[https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Protocol%2C%20TCP%20IP%2C%20HTTP%2C%20GET%2C%20POST/GETPOST2.png](HTML for Greet)
+
+- This code GETs an input from the user (their name)
 
 ## POST
 
 - Sends information (to a website)
+
+Example:
+
+![Python for greet](https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Protocol%2C%20TCP%20IP%2C%20HTTP%2C%20GET%2C%20POST/GETPOST1.png)
+
+[https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Protocol%2C%20TCP%20IP%2C%20HTTP%2C%20GET%2C%20POST/GETPOST2.png](HTML for Greet)
+
+- This code sends the input back to the HTML page
