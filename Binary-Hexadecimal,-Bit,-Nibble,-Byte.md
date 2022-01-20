@@ -17,6 +17,8 @@
 
 ## Nibble
 
+* 4 bits (half a byte)
+
 ## Byte
 
 * 8 bits
