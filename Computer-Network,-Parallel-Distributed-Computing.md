@@ -13,6 +13,14 @@
 
 * Computational method where tasks are separated into sequential operations, some can be performed simultaneously
 * Consists of both a parallel and sequential portion
+* Best for tasks that are independent of each other (can be completed simultaneously rather than sequentially)
+
+Execution Time
+
+![](https://github.com/AkhilNandhakumar/CSP-Midterm-Week-6/blob/main/static/parallel_computing.png)
+
+* Longest time on any processor
+* In the diagram above, the execution time is the time it takes to complete Tasks C and D on Core 3: 65 ms
 
 ### Distributed Computing
 
