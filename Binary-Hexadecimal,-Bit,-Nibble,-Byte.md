@@ -15,7 +15,7 @@
 
 * Requires fewer digits than binary to represent the same decimal number
 * 16 unique digits: 0-9 and A-F
-* The decimal number 149 in hexadecimal form would be 95
+* Used for representing RGB values, MAC addresses, etc.
 
 ## Bit
 
