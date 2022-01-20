@@ -17,5 +17,3 @@ Edit data from database table
 ## Delete
 Remove data from database table
 [Code](https://github.com/TheRadRabbidRabbit/Team-Lovelace/blob/main/crud/app_crud.py#L104-L113)
-
-### COMPLETE
