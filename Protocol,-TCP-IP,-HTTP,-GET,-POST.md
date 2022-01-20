@@ -55,7 +55,7 @@ Example:
 
 ![Python for greet](https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Protocol%2C%20TCP%20IP%2C%20HTTP%2C%20GET%2C%20POST/GETPOST1.png)
 
-![https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Protocol%2C%20TCP%20IP%2C%20HTTP%2C%20GET%2C%20POST/GETPOST2.png](HTML for Greet)
+![HTML for greet](https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Protocol%2C%20TCP%20IP%2C%20HTTP%2C%20GET%2C%20POST/GETPOST2.png)
 
 - This code GETs an input from the user (their name)
 
@@ -67,6 +67,6 @@ Example:
 
 ![Python for greet](https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Protocol%2C%20TCP%20IP%2C%20HTTP%2C%20GET%2C%20POST/GETPOST1.png)
 
-![https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Protocol%2C%20TCP%20IP%2C%20HTTP%2C%20GET%2C%20POST/GETPOST2.png](HTML for Greet)
+![HTML for greet](https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Protocol%2C%20TCP%20IP%2C%20HTTP%2C%20GET%2C%20POST/GETPOST2.png)
 
 - This code sends the input back to the HTML page
