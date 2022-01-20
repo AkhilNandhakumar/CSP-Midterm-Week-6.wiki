@@ -15,7 +15,7 @@ Example: Street laws 🚦
 
 ## TCP/IP
 
-TCP (Transmission Control Protocol): The main protocol that all the cool kids use
+TCP: The main protocol that all the cool kids use (Transmission Control Protocol)
 
 - Cuts data up into smaller bits and transfers them
 - Makes sure data gets there safely
