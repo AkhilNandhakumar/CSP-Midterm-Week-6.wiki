@@ -11,7 +11,11 @@
 
 * 2 to the power of (number of bits) represents the number of values that can be represented
 
-## Hexadecimal
+## Hexadecimal (Base 16)
+
+* Requires fewer digits than binary to represent the same decimal number
+* 16 unique digits: 0-9 and A-F
+* The decimal number 149 in hexadecimal form would be 95
 
 ## Bit
 
