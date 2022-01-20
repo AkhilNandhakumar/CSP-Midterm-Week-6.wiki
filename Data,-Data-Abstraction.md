@@ -8,7 +8,7 @@
 
 Example of Data: 🦃
 
-<img src="https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Screenshot%202022-01-19%20224716.png" alt="Picture of Gobblester 🦃" width="500">
+<img src="https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Data_DataAbstraction/Viscious%20Gobblester.png" alt="Picture of Gobblester 🦃" width="500">
 
 ## Data Abstraction
 
@@ -23,3 +23,17 @@ Example of Metadata:
 - This screenshot was made by Avinh Anthony Huynh 👨‍💻
 - This screenshot was made ‎Wednesday, ‎January ‎19, ‎2022, ‏‎10:47:21 PM 🐸
 - This is a screenshot I stole from JM at [csp.nighthawkcodingsociety.com](https://csp.nighthawkcodingsociety.com/y2022/tri2) 🧑‍🌾
+
+## How to find Metadata
+
+1. Have a file
+
+![Picture of Viscious Gobblester File](https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Data_DataAbstraction/Metadata1.png)
+
+2. Right-click the file
+
+![Picture of Viscious Gobblester Right-Clicked](https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Data_DataAbstraction/Metadata2.png)
+
+3. Click Properties
+
+![Picture of Viscious Gobblester Properties](https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Data_DataAbstraction/Metadata3.png)
