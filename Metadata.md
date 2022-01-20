@@ -1,4 +1,4 @@
-## Metadata
+## Metadata 📊's 📊
 
 - Information about information (信息的信息)
 - Can be:
@@ -12,7 +12,7 @@ Example of Metadata:
 - This screenshot was made ‎Wednesday, ‎January ‎19, ‎2022, ‏‎10:47:21 PM 🐸
 - This is a screenshot I stole from JM at [csp.nighthawkcodingsociety.com](https://csp.nighthawkcodingsociety.com/y2022/tri2) 🧑‍🌾
 
-## How to find Metadata
+## How to find Metadata 🔎 📊
 
 ### 1. Have a file 📁
 
