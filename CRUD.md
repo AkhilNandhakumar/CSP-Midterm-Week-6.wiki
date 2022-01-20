@@ -1,6 +1,6 @@
 # CRUD
 
-CRUD represents the four important functions of a storage application. We implemented these functions in a database.
+CRUD represents the four important functions of a storage application. We implemented these functions in a database (Can also do a live demo).
 
 ## Create
 Create data entries in a database table (columns and rows)
