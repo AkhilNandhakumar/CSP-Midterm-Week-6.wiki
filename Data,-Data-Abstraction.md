@@ -21,5 +21,5 @@ Example of Data: 🦃
 Example of Metadata:
 - This is a picture of a turkey 🖼️🦃
 - This screenshot was made by Avinh Anthony Huynh 👨‍💻
-- This screenshot was made ‎Wednesday, ‎January ‎19, ‎2022, ‏‎10:47:21 PM (It's Wednesday 🐸 my dudes)
+- This screenshot was made ‎Wednesday, ‎January ‎19, ‎2022, ‏‎10:47:21 PM 🐸
 - This is a screenshot I stole from JM at [csp.nighthawkcodingsociety.com](https://csp.nighthawkcodingsociety.com/y2022/tri2) 🧑‍🌾
