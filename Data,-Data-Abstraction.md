@@ -37,3 +37,5 @@ Example of Metadata:
 ### 3. Click Properties 📚
 
 ![Picture of Viscious Gobblester Properties](https://raw.githubusercontent.com/AkhilNandhakumar/CSP-Midterm-Week-6/main/static/Data_DataAbstraction/Metadata3.png)
+
+### 4. That's metadata 😎 
