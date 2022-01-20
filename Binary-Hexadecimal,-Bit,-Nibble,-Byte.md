@@ -1,7 +1,7 @@
 # Binary Hexadecimal, Bit, Nibble, Byte (Possible runtime)
 
 
-<img src="https://github.com/AkhilNandhakumar/CSP-Midterm-Week-6/blob/main/static/binary.png" width="600">
+<img src="https://github.com/AkhilNandhakumar/CSP-Midterm-Week-6/blob/32667a7362945a58c08eae1e6e5f5091d2c981c9/static/binary.png" width="600">
 
 ## Binary (Base 2)
 
