@@ -14,12 +14,12 @@ Example of Data: 🦃
 
 - Information about information (信息的信息)
 - Can be:
-    - Description: title, subject, genre, author
-    - Technical: file size, date of creation, type of compression
-    - More: [Extra Things](https://www.thoughtco.com/metadata-definition-and-examples-1019177#:~:text=A%20simple%20example%20of%20metadata,the%20year%20it%20was%20released.)
+    - Description: title, subject, genre, author 🧑‍🎨
+    - Technical: file size, date of creation, type of compression 📅
+    - More: [Extra Things](https://www.thoughtco.com/metadata-definition-and-examples-1019177#:~:text=A%20simple%20example%20of%20metadata,the%20year%20it%20was%20released.) 🤓
 
 Example of Metadata:
-- This is a picture of a turkey
-- This screenshot was made by Avinh Anthony Huynh
-- This screenshot was made ‎Wednesday, ‎January ‎19, ‎2022, ‏‎10:47:21 PM
-- This is a screenshot I stole from JM at [csp.nighthawkcodingsociety.com](https://csp.nighthawkcodingsociety.com/y2022/tri2)
+- This is a picture of a turkey 🖼️🦃
+- This screenshot was made by Avinh Anthony Huynh 👨‍💻
+- This screenshot was made ‎Wednesday, ‎January ‎19, ‎2022, ‏‎10:47:21 PM (It's Wednesday 🐸 my dudes)
+- This is a screenshot I stole from JM at [csp.nighthawkcodingsociety.com](https://csp.nighthawkcodingsociety.com/y2022/tri2) 🧑‍🌾
