@@ -12,7 +12,7 @@
 ### Parallel Computing
 
 * Computational method where tasks are separated into sequential operations, some can be performed simultaneously
-* Consists of both a parallel and sequential portion
+* Consists of both a **parallel and sequential** portion
 * Best for tasks that are independent of each other (can be completed simultaneously rather than sequentially)
 
 Execution Time
@@ -21,8 +21,8 @@ Execution Time
 
 ![](https://github.com/AkhilNandhakumar/CSP-Midterm-Week-6/blob/main/static/parallel_computing.png)
 
-* In the diagram above, the total execution time is the time it takes to complete Tasks C and D on Core 3: 65 ms
+* In the diagram above, the total execution time is the time it takes to complete Tasks C and D on Core 3: **65 ms**
 
 ### Distributed Computing
 
-### 
+* Computational model involving the **use of multiple devices to complete tasks and run a program**
