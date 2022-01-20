@@ -28,5 +28,7 @@ Execution Time
 * Computational model involving the **use of multiple devices to complete tasks and run a program**
 * Can be a mix of sequential and parallel computing
 * Solve problems that couldn’t be solved on a single computer due to processing time/storage
+* Requires a network and multiple devices
+* May take longer depending on response time
 
 Example: Google Web Search 🔎
