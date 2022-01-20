@@ -11,6 +11,8 @@ Analogy: Street laws 🚦
 - Makes sure everyone gets where they wanna go 🚗
 - Makes sure everyone gets there intact 💀🚗💨
 
+![Street image](https://www.cityofdenison.com/sites/default/files/styles/gallery500/public/imageattachments/streets/page/7201/coffin_complete.jpg?itok=6tBeVfuK)
+
 ## TCP/IP
 
 TCP: The Street Laws 🚦 (Transmission Control Protocol)
