@@ -15,30 +15,30 @@ Analogy: Street laws 🚦
 
 ## TCP/IP
 
-TCP: The Street Laws (Transmission Control Protocol)
+TCP: The Street Laws 🚦 (Transmission Control Protocol)
 
-- Cuts data up into smaller bits and transfers them
-- Makes sure data gets there safely
-- Made by the Internet Engineering Task Force (IETF)
+- Cuts data up into smaller bits and transfers them 🧩
+- Makes sure data gets there safely 🛑
+- Made by the Internet Engineering Task Force (IETF) 🧙
 
-IP: GPS and Addresses (Internet Protocol)
+IP: GPS and Addresses 🗺️ (Internet Protocol)
 
-- Defines where something goes
-- Creates an ID that defines where something goes or comes from (IP Address)
-- Works with the TCP to get data through a network safely
+- Defines where something goes 🧭
+- Creates an ID that defines where something goes or comes from (IP Address) 🏠
+- Works with the TCP to get data through a network safely 👍 
 
 Analogy:
-- TCP is the street laws defining the laws data should follow reach its location
-- TCP is the street laws by dividing traffic into smaller pieces
-- IP is GPS because it defines the exact route data needs to take to physically through the network
-- IP is Addresses because it labels the destination
+- TCP is the street laws defining the laws data should follow reach its location 📜
+- TCP is the street laws by dividing traffic into smaller pieces 🚶 
+- IP is GPS because it defines the exact route data needs to take to physically through the network 🛣️
+- IP is Addresses because it labels the destination 📍
 
-## HTTP (Hyper Text Transfer Protocol)
+## HTTP 🔗 (Hyper Text Transfer Protocol)
 
-- Communication between a Server and a Client
-- It uses Hyper links to get from one place to another
-- It gets images, sounds, and text
-- It updates the page with new info
+- Communication between a Server and a Client 💬
+- It uses Hyper links to get from one place to another ➡️
+- It gets images, sounds, and text 🖼️🔊🔠
+- It updates the page with new info 🔄
 
 Example:
 
