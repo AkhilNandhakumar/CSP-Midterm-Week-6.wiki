@@ -34,4 +34,8 @@ Palindrome Tester Code using OOP:
 
 ![](https://github.com/AkhilNandhakumar/CSP-Midterm-Week-6/blob/main/static/Screen%20Shot%202022-01-19%20at%208.08.48%20PM.png?raw=true)
 
+***
 
+Created Simple OOP example code:
+
+![](https://github.com/AkhilNandhakumar/CSP-Midterm-Week-6/blob/main/static/Screen%20Shot%202022-01-19%20at%208.33.43%20PM.png?raw=true)
