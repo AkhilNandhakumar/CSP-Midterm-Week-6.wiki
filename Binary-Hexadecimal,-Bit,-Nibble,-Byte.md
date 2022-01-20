@@ -9,8 +9,7 @@
 * 2 to the power of (number of bits) represents the number of values that can be represented
 
 
-
-## Hexadeimcal
+## Hexadecimal
 
 ## Bit
 
